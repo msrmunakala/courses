@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "ngrok": ".\\backend\\venv\\Scripts\\python.exe backend/ngrok_setup.py 8000 5173",
+    "backend": "cd backend && uvicorn main:app --reload",
+    "frontend": "cd frontend && npm run dev"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.2"
+  }
+}
